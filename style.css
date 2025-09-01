@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: pink;
+}
+
+form {
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    max-width: 300px;
+}
+
+label {
+    width: 100%;
+    display: inline-block; /*Para hacer que los elementos de linea se comporten como elementos de bloque*/
+}
+
+.label-radio {
+    width: 100%;
+    display: inline-block;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+input:not(type="radio") {
+    width: 100%;
+    display: inline-block;
+}
+
+button[type="submit"] { /*Todos los button que tengan como atributo*/
+    width: 100%;
+}

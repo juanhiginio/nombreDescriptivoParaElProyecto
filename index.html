@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formularios con HTML</title>
+</head>
+<body>
+    
+    <form action="">
+
+        <div class="form-group">
+            <label for="nombre_completo">Nombre Completo</label> 
+            <!--Descripción del Campo input, relacionado con el input correspondiente por medio del for="IDinput"-->
+            <input type="text" name="nombre_completo" id="nombre_completo" placeholder="Juan Diego Higinio Aranzazu">
+            <!--Para pedir información al usuario, siempre darle un name y un id que lo identifique-->
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <!--El name="" es escencial ya que es la clave con la que se relacionan los datos enviados, sin el name la información no envia-->
+            <input type="email" name="email" id="email" placeholder="juandiego@zentria.com.co">
+        </div>
+
+        <div class="form-group">
+            <label for="password">Contraseña</label>
+            <input type="password" name="password" id="password" placeholder="*****************">
+        </div>
+
+        <div class="form-group">
+            <!-- Todos los radios con el mismo name para que solo se pueda seleccionar una opción, si tienen 
+             distinto name se podrán seleccionar varias opciones simultaneamente -->
+            <label for="">Elige una de las siguientes opciones: </label>
+            <div>
+                <label for="Azul" class="label-radio">Azul</label>
+                <input type="radio" name="color" id="azul" value="Azul">
+            </div>
+            <div>
+                <label for="Rojo" class="label-radio">Rojo</label>
+                <input type="radio" name="color" id="Rojo" value="Rojo">
+            </div>
+            <div>
+                <label for="amarillo" class="label-radio">Amarillo</label>
+                <input type="radio" name="color" id="amarillo" value="Amarillo">
+            </div>
+            <div>
+                <label for="verde" class="label-radio">Verde</label>
+                <input type="radio" name="color" id="verde" value="Verde">
+            </div>
+        </div>
+
+        <div>
+            <label for="">Elegir un país: </label>
+            <select name="pais" id="pais"> <!--Lista de opciones-->
+                <option value="" hidden>Selecciona Un País</option> <!--hidden es para ocultar de las opciones posibes a seleccionar-->
+                <option value="CO">Colombia</option>
+                <option value="AR">Argentina</option>
+                <option value="BR">Brasil</option>
+                <option value="PE">Peú</option>
+                <option value="VE">Venezuela</option>
+            </select> 
+        </div>
+
+        <div>
+            <label for=""></label>
+            <!--Input para MUCHOS caracteres-->
+            <textarea name="textoLargo" id="textoLargo"></textarea>
+        </div>
+
+        <!-- <input type="submit" value="Enviar"> -> Value es el texto que se va a mostrar-->
+
+        <button type="submit">Enviar</button> <!--Boton de tipo submit o enviar-->
+
+    </form>
+
+</body>
+</html>
